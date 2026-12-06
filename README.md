@@ -81,6 +81,12 @@ Where:
 - R = Monthly Interest Rate
 - N = Total Number of Monthly Installments
 
+## Sample Outputs
+<img width="937" height="464" alt="image" src="https://github.com/user-attachments/assets/f59ae17b-add7-4df0-a832-511a86c89f6e" />
+<img width="917" height="349" alt="image" src="https://github.com/user-attachments/assets/5b5afe23-ffc0-4b4e-922e-199f43a274fc" />
+<img width="941" height="375" alt="image" src="https://github.com/user-attachments/assets/b644f693-90ae-4574-8bef-bc794ed24a73" />
+<img width="382" height="227" alt="image" src="https://github.com/user-attachments/assets/47221b24-7ed9-4f27-a3d5-4455a11177bd" />
+
 ## Author
 
 **Sai Manoj Ranga**
